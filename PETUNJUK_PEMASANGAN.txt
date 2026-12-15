@@ -1,0 +1,10 @@
+REVISI WEBGIS DRAINASE DKI JAKARTA
+
+1. Tutup tab browser yang sedang membuka file HTML lama.
+2. Salin WebGIS_Drainase_DKI_Jakarta_dengan_Landing.html ke folder ekspor QGIS yang berisi folder css, js, dan data.
+3. Jika Windows bertanya, pilih Replace/Ganti file lama.
+4. Pastikan folder css, js, dan data tetap sejajar dengan file HTML. Jangan hapus atau pindahkan folder tersebut.
+5. Buka file HTML revisi yang baru, bukan tab/file peta.html lama.
+6. Jika masih melihat tampilan lama, tekan Ctrl+F5.
+
+Perubahan: simbol polder menjadi ikon SVG tampungan air kecil. Semua fitur polder dari data asli tetap ditampilkan satu per satu; tidak menggunakan clustering dan tidak mengurangi titik.

@@ -1,0 +1,12 @@
+WEBGIS SISTEM DRAINASE DKI JAKARTA
+
+File: index.html (landing page) dan peta.html (webmap).
+
+CARA MEMASANG
+1. Buka folder hasil ekspor qgis2web yang sekarang berisi Modifikasi_AI.html serta folder css, js, dan data.
+2. Salin index.html dan peta.html ke folder yang sama dengan folder css, js, dan data.
+3. Pastikan peta.html berada satu tingkat dengan folder css, js, dan data. Jangan memindahkan folder aset tersebut.
+4. Buka index.html di browser. Klik tombol Jelajahi peta untuk membuka peta.html. Di halaman peta, tombol Beranda akan kembali ke landing page.
+5. Jika ingin menggunakan nama file map lama, jangan hapus file asli sebelum memastikan peta.html berhasil dibuka.
+
+Catatan: folder css, js, dan data dari ekspor QGIS tidak disertakan dalam paket ini karena yang tersedia hanya kode HTML. Ketiga folder tersebut wajib tetap berada di lokasi yang sama agar peta tampil lengkap.
